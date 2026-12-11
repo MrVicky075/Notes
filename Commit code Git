@@ -31,3 +31,7 @@ git remote set-url origin https://github.com/MrVicky075/Test.git (ISSUE)
 - git remote add origin https://github.com/MrVicky075/TaskManagement.git
 - git remote -v
 - git push -u origin main --force
+
+----------- still issue ---------
+open : eprocure.abcprocure.com
+- remove credential
